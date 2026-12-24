@@ -1,4 +1,8 @@
-# blueprint-site
+<p align="center">
+  <a href="https://raskell.io/articles/a-blueprint-for-the-static-web/">
+    <img src=".github/assets/banner.png" alt="blueprint-site, a website template: A static website with no server to patch." width="100%">
+  </a>
+</p>
 
 A static website with no server to patch: Zola renders it when a change is merged, Cloudflare Pages serves the
 files, and a single small Worker handles the one thing a file cannot. It is the site half of a blueprint; the app half
